@@ -28,7 +28,7 @@ Tests of the game engine:
 
 ## Stories and assets
 
-The stories are copied 1:1 from the Android app (`../escaperoom`) into `stories/` and listed in
+The stories are copied 1:1 from the Android app (`../`) into `stories/` and listed in
 `stories/index.json`, which the service worker uses to precache everything:
 
     python scripts/sync-assets.py

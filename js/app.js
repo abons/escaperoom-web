@@ -231,7 +231,7 @@ function showcase(story, p) {
   return tiles.length ? h('div', { class: 'showcase' }, ...tiles) : null;
 }
 
-// ---- keepsakes (../escaperoom/docs/besluiten/aandenken.md)
+// ---- keepsakes (../docs/besluiten/aandenken.md)
 
 /** A keepsake tile: its item plate, or a ✦ when it is text only. */
 function mementoTile(story, m, cls) {
@@ -255,7 +255,7 @@ function mementoBadge(story, m) {
     h('div', {}, h('p', { class: 'meta small' }, t('memento_label')), h('p', { class: 'memento-name' }, m.name)));
 }
 
-// ---- looking round after the end (../escaperoom/docs/besluiten/rondkijken-na-afloop.md)
+// ---- looking round after the end (../docs/besluiten/rondkijken-na-afloop.md)
 
 /** "Look round again" with one button per room, on the card of a finished story. */
 function tourRow(story) {
@@ -301,7 +301,7 @@ function showOutro(story) {
     next ? () => play(next) : goMenu, { label: t('copy_stats'), onClick: copyStats }, plate(story.id, 'outro'), secretParagraph(saves.load(story))); // the player hands the phone back here
 }
 
-/** The secret's outro paragraph in accent italics with a ✦, once it was found (../escaperoom/docs/besluiten/geheim.md); else null. */
+/** The secret's outro paragraph in accent italics with a ✦, once it was found (../docs/besluiten/geheim.md); else null. */
 function secretParagraph(p) {
   const para = p.secretParagraph();
   return para ? h('p', { class: 'panel-body secret-para' }, '\u2726 ' + para) : null;
@@ -472,7 +472,7 @@ function refreshWall() {
 
 /**
  * A tag per door of the room that says where it leads: a door with a `to`, or one already opened. The room it leads
- * to says "done" once solved (../escaperoom/docs/besluiten/deuren.md). The end (no room) gets none.
+ * to says "done" once solved (../docs/besluiten/deuren.md). The end (no room) gets none.
  */
 function doorTags(p) {
   const out = [];
@@ -806,7 +806,7 @@ function outcome(p, th, o) {
   }
 }
 
-/** The fill-in conclusion (../escaperoom/docs/besluiten/invul-conclusie.md); onAnswer has askCode's contract. */
+/** The fill-in conclusion (../docs/besluiten/invul-conclusie.md); onAnswer has askCode's contract. */
 function askAsk(ask, onAnswer) {
   refreshStatus();
   let m = null;
@@ -1028,7 +1028,7 @@ function showSearch(p, th) {
 
 /**
  * Through an open passage or a door opened before: no panel, no coins, straight into the room it leads to, with the
- * door's text in the message strip (../escaperoom/docs/besluiten/deuren.md).
+ * door's text in the message strip (../docs/besluiten/deuren.md).
  */
 function walkThrough(p, e) {
   const text = p.leave(e);

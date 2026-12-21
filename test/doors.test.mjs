@@ -1,4 +1,4 @@
-// Mirror of DoorsTest.kt: doors with a destination (../escaperoom/docs/besluiten/deuren.md).
+// Mirror of DoorsTest.kt: doors with a destination (../docs/besluiten/deuren.md).
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { parseStory, Progress, Side, ExitAsk, Difficulty } from '../js/engine.js';

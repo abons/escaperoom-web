@@ -1,5 +1,5 @@
 // Mirror of LookAgainTest.kt: `look` (details on a close-up) and `again` (a second text on a found thing).
-// Story rules run over $STORIES_DIR, else ../escaperoom/app/src/main/assets/stories, else ./stories.
+// Story rules run over $STORIES_DIR, else ../app/src/main/assets/stories, else ./stories.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';

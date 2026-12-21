@@ -194,7 +194,7 @@ function parseThing(o) {
     again: (strOrNull(o, 'again') || '').trim() ? strOrNull(o, 'again') : null,
     // a hidden coin (Layton): tapping gives one coin, once; no gives/needs/code. Not part of the puzzle.
     coin: optBool(o, 'coin', false),
-    // a fill-in conclusion asked after the needs and before the code (../escaperoom/docs/besluiten/invul-conclusie.md)
+    // a fill-in conclusion asked after the needs and before the code (../docs/besluiten/invul-conclusie.md)
     ask: parseAsk(o.ask),
     // the story's secret: no gives/needs/code, not part of the puzzle; found = the outro's extra paragraph
     secret: optBool(o, 'secret', false),
@@ -219,7 +219,7 @@ function parseExit(o) {
     input: optStr(o, 'input', 'digits'), len: optInt(o, 'len', code === null ? 0 : code.length),
     visibleWhen: condOf(o, 'visible'),
     ask: parseAsk(o.ask),
-    // doors (../escaperoom/docs/besluiten/deuren.md): id `exit` keeps the old key, `to` a room id, `arrive` a wall
+    // doors (../docs/besluiten/deuren.md): id `exit` keeps the old key, `to` a room id, `arrive` a wall
     id: optStr(o, 'id', 'exit') || 'exit', to: strOrNull(o, 'to'),
     arrive: strOrNull(o, 'arrive') === null ? null : Side.of(strOrNull(o, 'arrive')),
   });
@@ -337,7 +337,7 @@ export class Progress {
     this.finished = false;
     /**
      * Looking round after the end (Progress.tour): everything open, the exit always OPEN, nothing measured.
-     * Never saved: the save stays the real run (../escaperoom/docs/besluiten/rondkijken-na-afloop.md).
+     * Never saved: the save stays the real run (../docs/besluiten/rondkijken-na-afloop.md).
      */
     this.touring = false;
     /** @type {Map<string,{id:string,name:string}>} */
@@ -354,7 +354,7 @@ export class Progress {
     this.applied = new Map();
     /**
      * Doors gone through, as doorKeys: an opened door is a free passage afterwards. Optional in the save; an old save
-     * without it opened the main door of every room before roomIndex (../escaperoom/docs/besluiten/deuren.md).
+     * without it opened the main door of every room before roomIndex (../docs/besluiten/deuren.md).
      */
     this.opened = new Set();
     /** The item chosen in the inventory, or null. Not saved. */

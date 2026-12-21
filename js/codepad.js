@@ -230,7 +230,7 @@ function wheelPad(type, len, onSubmit) {
 }
 
 /**
- * A fill-in conclusion (../escaperoom/docs/besluiten/invul-conclusie.md): the sentence of ask with its gaps, a word bank
+ * A fill-in conclusion (../docs/besluiten/invul-conclusie.md): the sentence of ask with its gaps, a word bank
  * under it and a check button. Tap a word: it fills the first empty gap and leaves the bank; tap a filled gap: the word
  * goes back. Same contract as codePad: onSubmit(words) returns false for a wrong answer (the sentence turns red, shakes,
  * the gaps empty) or the next step, which runs after a short green flash. Returns {el, handleKey}. Mirrors AskView.kt.

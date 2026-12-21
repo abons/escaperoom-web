@@ -48,7 +48,7 @@ def main():
     with open(os.path.join(ROOT, "sw.js"), encoding="utf-8") as f:
         sw = f.read()
     now = cache_of(sw)
-    old_sw = git("show", ref + ":sw.js")
+    old_sw = git("show", ref + ":./sw.js")
     # union of both SHELL lists: a file dropped from or added to SHELL is a shell change too
     paths = ["stories"] + sorted(set(shell_files(sw) + shell_files(old_sw)))
     changed = [l for l in git("diff", "--name-only", ref, "--", *paths).splitlines() if l]

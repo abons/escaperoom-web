@@ -23,7 +23,7 @@ export class Wall {
     this.onTurn = () => {};
     this.onThing = () => {};
     this.onExit = () => {};
-    /** A tap on a further door of the room (not the main exit): ../escaperoom/docs/besluiten/deuren.md. */
+    /** A tap on a further door of the room (not the main exit): ../docs/besluiten/deuren.md. */
     this.onDoor = () => {};
     /** Further doors (visible ones), tappable like the exit; tags [{door, text}] say where a door leads. */
     this.more = [];

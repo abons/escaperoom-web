@@ -15,7 +15,7 @@ import shutil
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SRC = os.path.normpath(os.path.join(ROOT, "..", "escaperoom", "app", "src", "main", "assets", "stories"))
+SRC = os.path.normpath(os.path.join(ROOT, "..", "app", "src", "main", "assets", "stories"))
 CHECK = "--check" in sys.argv[1:]
 _args = [a for a in sys.argv[1:] if a != "--check"]
 if _args:  # optional: another checkout of the app (e.g. a worktree)

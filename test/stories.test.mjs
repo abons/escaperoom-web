@@ -1,5 +1,5 @@
 // Mirror of StoriesTest.kt: content rules and the solver, over every story found.
-// Directory: $STORIES_DIR, else ../escaperoom/app/src/main/assets/stories, else ./stories.
+// Directory: $STORIES_DIR, else ../app/src/main/assets/stories, else ./stories.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
