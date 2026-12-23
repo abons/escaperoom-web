@@ -94,6 +94,12 @@ button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .bar { display: flex; align-items: center; gap: 6px; font-size: 14px; color: var(--accent); }
 .bar .found { flex: 1; }
 .bar .coins { font-weight: 700; padding: 0 4px; }
+/* 360 px phones: keep the status buttons on one line (only "Gevonden x/y" may wrap) */
+@media (max-width: 380px) {
+  .bar { gap: 4px; }
+  .bar .btn { white-space: nowrap; padding-left: 6px; padding-right: 6px; min-width: 0; font-size: 12.5px; }
+  .bar .coins { white-space: nowrap; flex: none; padding: 0; }
+}
 
 .stage { position: relative; flex: 1; min-height: 0; container-type: size; }
 .stage-inner { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
@@ -266,8 +272,9 @@ button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .key-wrong::after { content: ''; position: absolute; inset: 0; background: #d64545; pointer-events: none; animation: key-red .4s ease-out forwards; }
 @keyframes key-shake { 0%, 100% { transform: none; } 20% { transform: translateX(-8px); } 40% { transform: translateX(7px); } 60% { transform: translateX(-5px); } 80% { transform: translateX(3px); } }
 @keyframes key-red { from { opacity: .35; } to { opacity: 0; } }
+.closeup.search .search-img { max-height: calc(100dvh - 310px); } /* the whole list stays in view */
 .search-left { color: var(--accent); font-weight: 700; padding: 8px 0 2px; align-self: stretch; }
-.search-list { align-self: stretch; max-height: 96px; overflow-y: auto; font-size: 15px; line-height: 1.5; }
+.search-list { align-self: stretch; max-height: 150px; overflow-y: auto; font-size: 15px; line-height: 1.5; }
 .search-name:not(:last-child)::after { content: ' \00b7 '; opacity: .5; }
 .search-name.found { text-decoration: line-through; opacity: .55; }
 .closeup-text { padding: 12px 0; white-space: pre-wrap; font-size: 16px; line-height: 1.4; align-self: stretch; }
