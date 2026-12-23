@@ -87,6 +87,7 @@ async function boot() {
   } catch (e) {
     console.warn(e);
   }
+  stories.sort((a, b) => a.difficulty - b.difficulty); // as Stories.load: easiest first, id order within one
   showMenu(true); // no help panel first: the first room teaches by doing (eerste-twee-minuten.md); help stays behind ?
 }
 

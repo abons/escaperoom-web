@@ -100,8 +100,8 @@
         {
           "id": "bureau", "wall": "north", "x": 0.08, "y": 0.55, "w": 0.8, "h": 0.38,
           "label": "Bureau",
-          "text": "In de onderste la ligt een kleine kluissleutel, geplakt onder een stapel formulieren. Op de agenda staat: 'Afspraak 9 sept, 09:40'. Je pakt de sleutel.",
-          "again": "De onderste la is leeg, op de formulieren na. De agenda ligt nog open: 'Afspraak 9 sept, 09:40'.",
+          "text": "In de onderste la ligt een kleine kluissleutel, geplakt onder een stapel formulieren. In de agenda staat een oude regel doorgestreept: 'Afspraak 9 sept, 09:40'. Die is al geweest. Je pakt de sleutel.",
+          "again": "De onderste la is leeg, op de formulieren na. De agenda ligt nog open; 'Afspraak 9 sept, 09:40' is doorgestreept, die is al geweest.",
           "gives": { "id": "key_safe", "name": "kluissleutel" }
         },
         {
